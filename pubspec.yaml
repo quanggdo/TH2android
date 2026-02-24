@@ -1,0 +1,41 @@
+name: smart_note_app
+description: "A Flutter note-taking application with offline storage and JSON serialization."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Local Storage
+  shared_preferences: ^2.0.15
+
+  # Date/Time Utilities
+  intl: ^0.19.0
+
+  # UUID Generation
+  uuid: ^4.0.0
+
+  # Grid Layout (Masonry/Staggered)
+  flutter_staggered_grid_view: ^0.7.0
+
+  # Animations (Optional)
+  lottie: ^2.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Uncomment and add assets if needed
+  # assets:
+  #   - assets/images/
+  #   - assets/animations/
